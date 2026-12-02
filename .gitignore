@@ -2,3 +2,5 @@
 .venv/
 .gradio/
 __pycache__/
+.DS_Store
+.env.example
